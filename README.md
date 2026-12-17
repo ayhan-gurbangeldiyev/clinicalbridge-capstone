@@ -213,6 +213,19 @@ PYTHONPATH=. jupyter nbconvert --to notebook --execute --inplace notebooks/03_de
 
 ---
 
+## Unit Tests
+
+The metric functions and data schemas have offline unit tests that need no API key:
+
+```bash
+pip install "pydantic>=2.0.0" pytest
+pytest -q
+```
+
+GitHub Actions runs them on Python 3.11 and 3.12 for every push and pull request.
+
+---
+
 ## Ethical Disclaimer
 
 > **This is an educational prototype. It must never be used for actual clinical decision-making.**
